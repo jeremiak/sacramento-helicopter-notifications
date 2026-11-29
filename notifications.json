@@ -35327,5 +35327,19 @@
     "neighborhood": "Northgate",
     "beat": "1C",
     "comments": "STAR was assisting ground units with a call regarding an assault near Truxel Rd/Vallarta Cir."
+  },
+  {
+    "date": "20261128",
+    "time": "5:16 PM",
+    "neighborhood": "American River Parkway",
+    "beat": "2C",
+    "comments": "AIR1 assisted units checking the area of Expo Pkwy/Exposition Blvd for a theft suspect."
+  },
+  {
+    "date": "20261128",
+    "time": "5:43 PM",
+    "neighborhood": "Downtown",
+    "beat": "3A",
+    "comments": "AIR1 checked the area of P St/7th St for a domestic violence suspect."
   }
 ]
