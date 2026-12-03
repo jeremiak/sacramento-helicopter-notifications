@@ -35376,5 +35376,68 @@
     "neighborhood": "South Natomas",
     "beat": "1B",
     "comments": "Air unit assisting after reports of a possible break in"
+  },
+  {
+    "date": "20261201",
+    "time": "1:23 PM",
+    "neighborhood": "Upper Land Park",
+    "beat": "4A",
+    "comments": "Report of a fight involving weapons.  Weapon was unfounded."
+  },
+  {
+    "date": "20261201",
+    "time": "4:39 PM",
+    "neighborhood": "Greenbrier",
+    "beat": "1A",
+    "comments": "Air unit assisting in attempting to stop a vehicle that fled from police"
+  },
+  {
+    "date": "20261201",
+    "time": "5:00 PM",
+    "neighborhood": "Parkway",
+    "beat": "5B",
+    "comments": "SPD Air unit was enroute to assist ground units in the area of Florin rd./franklin blvd, on reports of one vehicle ramming another vehicle."
+  },
+  {
+    "date": "20261201",
+    "time": "5:02 PM",
+    "neighborhood": "Natomas Park",
+    "beat": "1A",
+    "comments": "SPD Air unit was enroute to assist ground units on reports of a large fight in area of Mabry/Bankside Way. Units arrived on scene and were unable to locate anyone in a large fight."
+  },
+  {
+    "date": "20261201",
+    "time": "5:52 PM",
+    "neighborhood": "",
+    "beat": "6B",
+    "comments": "Air unit assisting in checking area for possible armed subject"
+  },
+  {
+    "date": "20261201",
+    "time": "6:23 PM",
+    "neighborhood": "Valley Hi / North Laguna",
+    "beat": "5B",
+    "comments": "Air unit assisted ground units on Pivot Ct. detaining a suspect."
+  },
+  {
+    "date": "20261201",
+    "time": "8:47 PM",
+    "neighborhood": "Central Oak Park",
+    "beat": "6A",
+    "comments": "Air unit assisting in searching for suspect"
+  },
+  {
+    "date": "20261202",
+    "time": "4:36 PM",
+    "neighborhood": "Valley Hi / North Laguna",
+    "beat": "5C",
+    "comments": "Helicopter assisted ground units with reports of a shooting in the 7400 Block of Imagination Pkwy."
+  },
+  {
+    "date": "20261202",
+    "time": "7:19 PM",
+    "neighborhood": "",
+    "beat": "1A",
+    "comments": "Helicopter assisted ground units locate theft suspects."
   }
 ]
