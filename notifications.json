@@ -35428,6 +35428,13 @@
   },
   {
     "date": "20261202",
+    "time": "10:42 PM",
+    "neighborhood": "",
+    "beat": "6C",
+    "comments": "STAR assisting ground units in locating subject near Stockton Blvd and 65th St."
+  },
+  {
+    "date": "20261202",
     "time": "4:36 PM",
     "neighborhood": "Valley Hi / North Laguna",
     "beat": "5C",
@@ -35439,5 +35446,61 @@
     "neighborhood": "",
     "beat": "1A",
     "comments": "Helicopter assisted ground units locate theft suspects."
+  },
+  {
+    "date": "20261202",
+    "time": "8:59 PM",
+    "neighborhood": "Sierra Oaks",
+    "beat": "7B",
+    "comments": "Air1 was assisting ground units on a vehicle break in on the 200 block Howe Ave"
+  },
+  {
+    "date": "20261202",
+    "time": "9:15 PM",
+    "neighborhood": "Swanston Estates",
+    "beat": "2C",
+    "comments": "Air1 was assisting ground units in locating a female on the 2000 Connie Dr block."
+  },
+  {
+    "date": "20261202",
+    "time": "9:25 PM",
+    "neighborhood": "Robla",
+    "beat": "2A",
+    "comments": "AIR1 assisted ground units in searching for suspect in possible robbery on the 400 block of Jessie Ave."
+  },
+  {
+    "date": "20261203",
+    "time": "3:03 PM",
+    "neighborhood": "Del Paso Heights",
+    "beat": "2A",
+    "comments": "STAR was assisting units on locating a subject climbing over the overpass railing."
+  },
+  {
+    "date": "20261203",
+    "time": "4:19 PM",
+    "neighborhood": "",
+    "beat": "2C",
+    "comments": "STAR is assisting units on a domestic violence call."
+  },
+  {
+    "date": "20261203",
+    "time": "8:13 PM",
+    "neighborhood": "South Natomas",
+    "beat": "1B",
+    "comments": "AIR1 was assisting units in locating a domestic violence suspect."
+  },
+  {
+    "date": "20261203",
+    "time": "8:37 PM",
+    "neighborhood": "Old North Sacramento",
+    "beat": "2C",
+    "comments": "AIR1 was assisting units in locating a felony assault suspect."
+  },
+  {
+    "date": "20261203",
+    "time": "8:59 PM",
+    "neighborhood": "Florin Fruitridge Industrial Park",
+    "beat": "6C",
+    "comments": "AIR1 is assisting units in locating robbery suspects."
   }
 ]
