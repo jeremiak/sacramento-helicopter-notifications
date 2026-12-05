@@ -35470,6 +35470,20 @@
   },
   {
     "date": "20261203",
+    "time": "10:24 PM",
+    "neighborhood": "Newton Booth",
+    "beat": "3B",
+    "comments": "AIR1 was assisting units on a vehicle pursuit."
+  },
+  {
+    "date": "20261203",
+    "time": "10:37 PM",
+    "neighborhood": "Valley Hi / North Laguna",
+    "beat": "5C",
+    "comments": "AIR1 was assisting units on a domestic violence call."
+  },
+  {
+    "date": "20261203",
     "time": "3:03 PM",
     "neighborhood": "Del Paso Heights",
     "beat": "2A",
@@ -35502,5 +35516,61 @@
     "neighborhood": "Florin Fruitridge Industrial Park",
     "beat": "6C",
     "comments": "AIR1 is assisting units in locating robbery suspects."
+  },
+  {
+    "date": "20261204",
+    "time": "10:05 PM",
+    "neighborhood": "Richmond Grove",
+    "beat": "3A",
+    "comments": "STAR assisting ground units in the area of 13th st and R st for reports of a drunk driver"
+  },
+  {
+    "date": "20261204",
+    "time": "10:08 PM",
+    "neighborhood": "South Hagginwood",
+    "beat": "2B",
+    "comments": "STAR assisting ground units in the area of Rio Linda Blvd and Eleanor Ave for a stolen vehicle"
+  },
+  {
+    "date": "20261204",
+    "time": "11:50 PM",
+    "neighborhood": "Ben Ali",
+    "beat": "2C",
+    "comments": "AIR1 assisting ground units in the area of Marconi ave/Marconi cir for reports of a drunk driver"
+  },
+  {
+    "date": "20261204",
+    "time": "3:39 PM",
+    "neighborhood": "Sundance Lake",
+    "beat": "1A",
+    "comments": "STAR assisted units on a burglary in the area of Del Paso Rd/Natomas Central Dr."
+  },
+  {
+    "date": "20261204",
+    "time": "3:51 PM",
+    "neighborhood": "Natomas Corporate Center",
+    "beat": "1B",
+    "comments": "STAR assisted units on a possible burglary in the area of W El Camino Ave/Millcreek Dr."
+  },
+  {
+    "date": "20261204",
+    "time": "6:35 PM",
+    "neighborhood": "South Hagginwood",
+    "beat": "2B",
+    "comments": "STAR assisting ground units in the area of Acacia Ave and Branch St for reports of a suspicious subject going through backyards"
+  },
+  {
+    "date": "20261204",
+    "time": "8:46 PM",
+    "neighborhood": "Erikson Industrial Park",
+    "beat": "2C",
+    "comments": "Air1 assisting ground units in the area of Silica Ave and Knoll St for a traffic stop"
+  },
+  {
+    "date": "20261204",
+    "time": "9:53 PM",
+    "neighborhood": "Mansion Flats",
+    "beat": "3A",
+    "comments": "STAR assisting ground units in the area of E st and 13th st on a pursuit"
   }
 ]
