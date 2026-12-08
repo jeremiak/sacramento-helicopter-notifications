@@ -35600,5 +35600,68 @@
     "neighborhood": "East Sacramento",
     "beat": "7A",
     "comments": "STAR assisted units on a report of an armed subject in the area of J St/37th St."
+  },
+  {
+    "date": "20261207",
+    "time": "10:29 PM",
+    "neighborhood": "South Hagginwood",
+    "beat": "2B",
+    "comments": "Star responded to the area of Del Paso Blvd and El Camino Ave to assist patrol units enrt for reports of a physical assault in progress."
+  },
+  {
+    "date": "20261207",
+    "time": "10:38 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "Star responded to the area of Tamoshanter Way and 62nd Ave to assist patrol officers on a traffic stop."
+  },
+  {
+    "date": "20261207",
+    "time": "1:33 PM",
+    "neighborhood": "Natomas Crossing",
+    "beat": "1A",
+    "comments": "AIR1 assisting units looking for a robbery suspect in the area of Amelia Rose Way/Amelia Earhart Ave."
+  },
+  {
+    "date": "20261207",
+    "time": "2:01 PM",
+    "neighborhood": "East Sacramento",
+    "beat": "7A",
+    "comments": "Helicopter was assisting ground units with a report of a parental abduction near 39th St and P St. Officers are still working through the call."
+  },
+  {
+    "date": "20261207",
+    "time": "2:09 PM",
+    "neighborhood": "Hagginwood",
+    "beat": "2B",
+    "comments": "Air unit was assisting on reports of subjects with firearms near Hagginwood Park. Officers were unable to locate anyone with a weapon."
+  },
+  {
+    "date": "20261207",
+    "time": "4:24 PM",
+    "neighborhood": "Old North Sacramento",
+    "beat": "2B",
+    "comments": "Air unit assisted in searching for unknown caller with an unknown emergency"
+  },
+  {
+    "date": "20261207",
+    "time": "5:23 PM",
+    "neighborhood": "East Del Paso Heights",
+    "beat": "2A",
+    "comments": "AIR1 assisting ground units in the area of Ivy st and Grove for reports of a suspicious subject"
+  },
+  {
+    "date": "20261207",
+    "time": "7:35 PM",
+    "neighborhood": "Noralto",
+    "beat": "2B",
+    "comments": "Air unit assisting in search for subject who fled from police"
+  },
+  {
+    "date": "20261207",
+    "time": "8:17 PM",
+    "neighborhood": "Noralto",
+    "beat": "2B",
+    "comments": "AIR1 assisting ground units in the area of Las Palmas and Forrest St for suspicious subjects"
   }
 ]
