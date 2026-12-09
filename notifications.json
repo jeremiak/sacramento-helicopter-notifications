@@ -35663,5 +35663,54 @@
     "neighborhood": "Noralto",
     "beat": "2B",
     "comments": "AIR1 assisting ground units in the area of Las Palmas and Forrest St for suspicious subjects"
+  },
+  {
+    "date": "20261208",
+    "time": "2:01 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "Helicopter was assisting units in the area of Craig Ave and 23rd St who were conducting a felony traffic stop. The subject has been detained."
+  },
+  {
+    "date": "20261208",
+    "time": "2:09 PM",
+    "neighborhood": "Pocket",
+    "beat": "4C",
+    "comments": "Helicopter in the area of Steamboat Way and Gloria Dr assisting officers with a missing 13 y/o male. Units are still working the call."
+  },
+  {
+    "date": "20261208",
+    "time": "4:33 PM",
+    "neighborhood": "",
+    "beat": "UI",
+    "comments": "AIR1 was en route to the area of Hanks St and Countryroads Dr in the county to assist the Sheriff's Department with a pursuit"
+  },
+  {
+    "date": "20261208",
+    "time": "4:37 PM",
+    "neighborhood": "Fruitridge Manor",
+    "beat": "6B",
+    "comments": "AIR1 flew over the area of Ortega Street and Jansen Drive to make announcements to be on the lookout for a missing person"
+  },
+  {
+    "date": "20261208",
+    "time": "6:15 PM",
+    "neighborhood": "Marshall School",
+    "beat": "3B",
+    "comments": "Air unit assisting on detaining a subject"
+  },
+  {
+    "date": "20261208",
+    "time": "8:29 PM",
+    "neighborhood": "Westlake",
+    "beat": "1A",
+    "comments": "Air unit assisting after reports of suspicious activity"
+  },
+  {
+    "date": "20261208",
+    "time": "8:59 PM",
+    "neighborhood": "American River Parkway",
+    "beat": "2C",
+    "comments": "STAR assisting ground units in locating a suspect loitering on private property on commerce circle."
   }
 ]
