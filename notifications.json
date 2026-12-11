@@ -35712,5 +35712,19 @@
     "neighborhood": "American River Parkway",
     "beat": "2C",
     "comments": "STAR assisting ground units in locating a suspect loitering on private property on commerce circle."
+  },
+  {
+    "date": "20261210",
+    "time": "5:09 PM",
+    "neighborhood": "Village 5",
+    "beat": "1A",
+    "comments": "AIR1 checked the area of Del Paso Rd and Gateway Park Blvd for a suspicious person"
+  },
+  {
+    "date": "20261210",
+    "time": "5:25 PM",
+    "neighborhood": "",
+    "beat": "3A",
+    "comments": "AIR1 checked the area of N 12th St and N B St for a subject throwing things at passing vehicles"
   }
 ]
