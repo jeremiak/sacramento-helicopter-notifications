@@ -35726,5 +35726,54 @@
     "neighborhood": "",
     "beat": "3A",
     "comments": "AIR1 checked the area of N 12th St and N B St for a subject throwing things at passing vehicles"
+  },
+  {
+    "date": "20261211",
+    "time": "2:35 PM",
+    "neighborhood": "American River Parkway",
+    "beat": "1B",
+    "comments": "STAR assisting ground units in the area of I5 and Garden Hwy for a welfare check"
+  },
+  {
+    "date": "20261211",
+    "time": "2:56 PM",
+    "neighborhood": "Land Park",
+    "beat": "4A",
+    "comments": "STAR assisted units looking for a domestic violence suspect in the area of Broadway/Riverside Blvd."
+  },
+  {
+    "date": "20261211",
+    "time": "5:53 PM",
+    "neighborhood": "Sierra Oaks",
+    "beat": "7B",
+    "comments": "STAR assisting ground units in the area of Howe and University for reports of a drunk driver"
+  },
+  {
+    "date": "20261211",
+    "time": "6:01 PM",
+    "neighborhood": "Ben Ali",
+    "beat": "2C",
+    "comments": "STAR assisting ground units in the area of Marconi and Connie for reports of a stolen vehicle"
+  },
+  {
+    "date": "20261211",
+    "time": "6:35 PM",
+    "neighborhood": "Natomas Corporate Center",
+    "beat": "1B",
+    "comments": "STAR assisting ground units in the area of Millcreek and W El Camino for reports of a armed subject"
+  },
+  {
+    "date": "20261211",
+    "time": "8:38 PM",
+    "neighborhood": "Noralto",
+    "beat": "2B",
+    "comments": "AIR1 assisting ground units in the area of Edgewater and Santiago for reports of subjects breaking into vehicles"
+  },
+  {
+    "date": "20261212",
+    "time": "2:04 AM",
+    "neighborhood": "",
+    "beat": "UI",
+    "comments": "air unit assisted with pursuit"
   }
 ]
