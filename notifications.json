@@ -35775,5 +35775,26 @@
     "neighborhood": "",
     "beat": "UI",
     "comments": "air unit assisted with pursuit"
+  },
+  {
+    "date": "20261212",
+    "time": "5:08 PM",
+    "neighborhood": "Curtis Park",
+    "beat": "4A",
+    "comments": "STAR assisting ground units in the area of 24th st and Castro for reports of a suspicious subject"
+  },
+  {
+    "date": "20261212",
+    "time": "5:11 PM",
+    "neighborhood": "North Oak Park",
+    "beat": "6A",
+    "comments": "STAR assisting ground units in the area of 39th st and 3rd ave for reports of a home break in"
+  },
+  {
+    "date": "20261212",
+    "time": "5:48 PM",
+    "neighborhood": "Rp - Sports Complex",
+    "beat": "1A",
+    "comments": "STAR assisting ground units in the area of Natomas Blvd and Park Place Dr for reports of a robbery"
   }
 ]
