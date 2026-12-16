@@ -35796,5 +35796,54 @@
     "neighborhood": "Rp - Sports Complex",
     "beat": "1A",
     "comments": "STAR assisting ground units in the area of Natomas Blvd and Park Place Dr for reports of a robbery"
+  },
+  {
+    "date": "20261214",
+    "time": "2:22 PM",
+    "neighborhood": "Parkway",
+    "beat": "5C",
+    "comments": "Air unit assisting in checking area for armed vehicle."
+  },
+  {
+    "date": "20261214",
+    "time": "4:57 PM",
+    "neighborhood": "Village 5",
+    "beat": "1A",
+    "comments": "Air unit assisting after reports of possible shooting"
+  },
+  {
+    "date": "20261214",
+    "time": "5:19 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "AIR1 assisting ground units in the area of Coral Gables and Meadowview rd for a domestic dispute"
+  },
+  {
+    "date": "20261214",
+    "time": "7:39 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "Air unit assisting in following a driver who fled from police"
+  },
+  {
+    "date": "20261214",
+    "time": "8:17 PM",
+    "neighborhood": "Ben Ali",
+    "beat": "2C",
+    "comments": "AIR1 assisting ground units in the area of Auburn and Marconi for reports of a subject with a weapon"
+  },
+  {
+    "date": "20261215",
+    "time": "2:56 PM",
+    "neighborhood": "American River Parkway",
+    "beat": "2C",
+    "comments": "Star assisting in the search for a male in a wheelchair in the area of exposition blvd and leisure lane"
+  },
+  {
+    "date": "20261215",
+    "time": "3:26 PM",
+    "neighborhood": "South Hagginwood",
+    "beat": "2B",
+    "comments": "STAR unit assisting in the search for an assault near the area of Marysville blvd and Arcade blvd"
   }
 ]
