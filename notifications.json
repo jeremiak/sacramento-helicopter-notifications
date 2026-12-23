@@ -36055,5 +36055,33 @@
     "neighborhood": "Woodlake",
     "beat": "2C",
     "comments": "STAR assisted ground units looking for suspicious person in the area of Cantalier/Woodlake with no incident."
+  },
+  {
+    "date": "20261222",
+    "time": "10:06 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "STAR assisted ground units in locating suspicious subjects in the area of Leford Way and Richfield Way."
+  },
+  {
+    "date": "20261222",
+    "time": "7:46 PM",
+    "neighborhood": "Airport",
+    "beat": "4B",
+    "comments": "Air unit checking for suspicious activity"
+  },
+  {
+    "date": "20261222",
+    "time": "9:34 PM",
+    "neighborhood": "Natomas Crossing",
+    "beat": "1A",
+    "comments": "STAR assisting ground units in locating a male near the Truxel Rd and Gateway Park Rd intersection."
+  },
+  {
+    "date": "20261222",
+    "time": "9:59 PM",
+    "neighborhood": "Florin Fruitridge Industrial Park",
+    "beat": "6C",
+    "comments": "STAR assisting ground units in locating a suspicious subject in the area of Elder Creek Rd and Younger Creek Dr"
   }
 ]
