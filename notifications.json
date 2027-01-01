@@ -36146,5 +36146,47 @@
     "neighborhood": "",
     "beat": "UI",
     "comments": "AIR1 is assisting the sheriff's department with a perimeter."
+  },
+  {
+    "date": "20261231",
+    "time": "11:19 PM",
+    "neighborhood": "Valley Hi / North Laguna",
+    "beat": "5B",
+    "comments": "air unit assisting with a possible break in near paramount cir and center pkwy"
+  },
+  {
+    "date": "20261231",
+    "time": "12:16 PM",
+    "neighborhood": "Wills Acres",
+    "beat": "2B",
+    "comments": "STAR assisting ground units in the area of Las Palmas Ave and Norwood Ave for a possible domestic violence call for service"
+  },
+  {
+    "date": "20261231",
+    "time": "12:28 PM",
+    "neighborhood": "Valley Hi / North Laguna",
+    "beat": "5C",
+    "comments": "STAR assisting ground units in the 5900 block of Bamford Dr for reports of domestic violence"
+  },
+  {
+    "date": "20261231",
+    "time": "12:41 PM",
+    "neighborhood": "",
+    "beat": "6B",
+    "comments": "STAR assisting ground units in the area of Stockton Blvd and Elder Creek Rd in locating a stolen vehicle"
+  },
+  {
+    "date": "20261231",
+    "time": "6:47 PM",
+    "neighborhood": "Meadowview",
+    "beat": "5A",
+    "comments": "AIR1 assisted ground units in attempting to locate a possible suspicious subject."
+  },
+  {
+    "date": "20261231",
+    "time": "7:33 PM",
+    "neighborhood": "Downtown",
+    "beat": "3A",
+    "comments": "STAR assisting ground units in the area of Crocker Park for reports of an assault"
   }
 ]
