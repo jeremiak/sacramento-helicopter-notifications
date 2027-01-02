@@ -36188,5 +36188,26 @@
     "neighborhood": "Downtown",
     "beat": "3A",
     "comments": "STAR assisting ground units in the area of Crocker Park for reports of an assault"
+  },
+  {
+    "date": "20270101",
+    "time": "2:44 PM",
+    "neighborhood": "Natomas Park",
+    "beat": "1A",
+    "comments": "air unit assisted with a possible robbery near club center dr and natomas blvd"
+  },
+  {
+    "date": "20270101",
+    "time": "3:37 PM",
+    "neighborhood": "South Hagginwood",
+    "beat": "2B",
+    "comments": "air unit assisted with a break in near arcade blvd and branch st"
+  },
+  {
+    "date": "20270101",
+    "time": "4:22 PM",
+    "neighborhood": "",
+    "beat": "UI",
+    "comments": "air unit assisted with pursuing an e bike near roosevelt ave and 48th street"
   }
 ]
